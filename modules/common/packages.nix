@@ -1,0 +1,31 @@
+{ pkgs, ... }:
+{
+  environment.systemPackages = with pkgs; [
+    btop
+    curl
+    dig
+    fd
+    git
+    gnumake
+    helix
+    htop
+    ipcalc
+    less
+    lf
+    neovim
+    nh
+    nushell
+    p7zip
+    ripgrep
+    rsync
+    tmux
+    traceroute
+    tree
+    unzip
+    vim
+    wget
+    xz
+    zip
+    zstd
+  ];
+}
