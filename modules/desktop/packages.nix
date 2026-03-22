@@ -27,14 +27,11 @@ let
     eza
     fzf
     libnotify
-    ripgrep
-    zoxide
   ];
 
   # Developer tools (system-level)
   devTools = with pkgs; [
     gcc
-    gh
     nodejs
     tree-sitter
   ];
@@ -47,7 +44,6 @@ let
       ffmpeg
       lazydocker
       lazygit
-      vscode
     ]
     ++ lib.optionals (pkgs.system == "x86_64-linux") [
       typora
