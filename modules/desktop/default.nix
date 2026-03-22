@@ -15,6 +15,7 @@ in
   imports = [
     ./audio.nix
     ./bluetooth.nix
+    ./dms.nix
     ./fonts.nix
     ./greeter.nix
     ./hyprland.nix
@@ -83,7 +84,6 @@ in
 
         ./btop.nix
         ./direnv.nix
-        ./dms.nix
         ./ghostty.nix
         ./git.nix
         ./hypridle.nix

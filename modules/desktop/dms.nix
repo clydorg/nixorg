@@ -1,18 +1,20 @@
 { inputs, ... }:
 {
-  imports = [ inputs.dankMaterialShell.homeModules.dankMaterialShell.default ];
+  imports = [ inputs.dankMaterialShell.nixosModules.dank-material-shell ];
 
-  programs.dankMaterialShell = {
-    enable = true;
-    enableSystemd = true;
-    enableSystemMonitoring = true;
-    enableClipboard = true;
-    enableVPN = true;
-    enableBrightnessControl = true;
-    enableColorPicker = true;
-    enableDynamicTheming = true;
-    enableAudioWavelength = true;
-    enableCalendarEvents = true;
-    enableSystemSound = true;
-  };
+  home-manager.sharedModules = [
+    {
+      imports = [ inputs.dankMaterialShell.homeModules.dank-material-shell ];
+
+      programs.dank-material-shell = {
+        enable = true;
+        systemd.enable = true;
+        enableSystemMonitoring = true;
+        enableVPN = true;
+        enableDynamicTheming = true;
+        enableAudioWavelength = true;
+        enableCalendarEvents = true;
+      };
+    }
+  ];
 }

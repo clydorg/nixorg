@@ -3,6 +3,8 @@
   # TODO: add hardware-configuration.nix when server is provisioned
   # imports = [ ./hardware.nix ];
 
+  nixpkgs.hostPlatform = "x86_64-linux";
+
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
