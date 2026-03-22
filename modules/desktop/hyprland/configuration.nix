@@ -22,7 +22,7 @@ in
     "$fileManager" = lib.mkDefault "$terminal -e lf";
     "$browser" = lib.mkDefault "brave --new-window --ozone-platform=wayland --enable-features=TouchpadOverscrollHistoryNavigation";
     "$music" = lib.mkDefault "spotify";
-    "$passwordManager" = lib.mkDefault "bitwarden";
+    "$passwordManager" = lib.mkDefault "keepassxc";
     "$messenger" = lib.mkDefault "signal-desktop";
     "$webapp" = lib.mkDefault "$browser --app";
 
